@@ -1,3 +1,9 @@
+<img width="1920" height="1080" alt="update blood request" src="https://github.com/user-attachments/assets/1cf1ba01-c09e-4190-bc68-aaaa76d0a309" />
+<img width="1920" height="1080" alt="Serach blood request" src="https://github.com/user-attachments/assets/5688773d-ab6d-4fa6-a5b4-8a3274397dd1" />
+<img width="1920" height="1080" alt="manage contact us" src="https://github.com/user-attachments/assets/14c7c863-b023-4529-be23-ab814d440919" />
+<img width="1920" height="1080" alt="manage blood" src="https://github.com/user-attachments/assets/1f3644b3-3fe1-4915-9d1c-8d35c2dda012" />
+<img width="1920" height="1080" alt="manage blood request" src="https://github.com/user-attachments/assets/01c55ad7-ddaa-4781-8a4e-164b9f2e0a10" />
+<img width="1920" height="1080" alt="manage blood page" src="https://github.com/user-attachments/assets/706d34bb-b32a-46f2-927a-28ba68ec5009" />
 <img width="1920" height="1080" alt="reset password" src="https://github.com/user-attachments/assets/1be1d31c-b74a-4880-84fd-8eabd39d7e22" />
 <img width="1920" height="1080" alt="Registration" src="https://github.com/user-attachments/assets/0f0dde37-eb05-4d2b-96f4-4bcf80cf0061" />
 <img width="1920" height="1080" alt="Registration 2" src="https://github.com/user-attachments/assets/dd0194cd-8d11-444b-965d-a6234bcc1c52" />

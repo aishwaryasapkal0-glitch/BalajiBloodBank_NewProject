@@ -1,7 +1,7 @@
 # Balaji Blood Bank Management System
 
 ## Overview
-Balaji Blood Bank Management System is a web application built with PHP and MySQL. It brings blood donors and people who need blood onto one platform, and gives the administrator a panel to manage the data.
+Balaji Blood Bank Management System is a web application built with PHP and MySQL. It brings blood donors and people who need blood on to one platform, and gives the administrator a panel to manage the data.
 
 ## Problem Statement
 In an emergency, finding a suitable donor by phone calls or paper records takes time. This system keeps donor information in a database so that it can be searched quickly.
